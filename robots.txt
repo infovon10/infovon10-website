@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://infovon10.github.io/infovon10-website/sitemap.xml
